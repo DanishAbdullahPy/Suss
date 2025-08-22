@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contacts & Location Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; background: #f7f7f7; }
+    button { padding: 0.7em 1.5em; margin: 14px 0; border-radius: 6px; border: none; background: #222; color: #fff; font-size: 1rem;}
+    #result, #loc-output { margin-top: 15px; }
+    table, th, td { border: 1px solid #bbb; border-collapse: collapse; padding: 0.39em;}
+    th {background: #eee;}
+    td {background: #fff;}
+    @media (max-width: 600px) {
+      body {margin: 12px;}
+      table, th, td {font-size: 0.94em;}
+    }
+  </style>
+</head>
+<body>
+  <h2>Contact & Location Access Demo</h2>
+  <button id="contact-btn" hidden>Pick Contacts</button>
+  <div id="result"></div>
+  <button id="loc-btn">Get Location</button>
+  <div id="loc-output"></div>
+  <button id="save-btn">Download Data as TXT</button>
+  <script src="main.js"></script>
+</body>
+</html>
